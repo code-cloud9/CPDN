@@ -14,7 +14,7 @@ Figure 2 illustrates the method; Table S.1 lists the simulation settings used in
 
 ## Requirements
 
-Use R with RStudio for the interactive analyses, and Python 3 for the inference plots. Install the required packages once:
+Use R with RStudio for the interactive analyses, and Python for the inference plots. Install the required packages once:
 
 ```r
 install.packages(c("irlba", "Matrix", "doParallel", "foreach",
