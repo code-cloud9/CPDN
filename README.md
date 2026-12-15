@@ -41,7 +41,7 @@ For example, `fig3-er-Binary-diff-sparsity.R` uses `rho = 0.1, 0.08, 0.06`. In t
 
 For Table S.2, run `tableS2-er-Binary-missing-Pr.R` and `tableS2-er-Binary-all-P.R`. The final expressions give the accuracy results for the first and second columns, respectively.
 
-## CP inference: Figures 5–6
+## CP inference
 
 **Quick plotting.** Run:
 
@@ -55,7 +55,7 @@ This script contains the summary values from the saved simulation outputs and dr
 
 Saved outputs are provided to avoid repeating the expensive simulations: see `n600/output/`, `n800/output/`, and `n1000/output/` (the last directory is spelled `putput` in this distribution). If you rerun or change the simulations, update the arrays in the Python plotting script with the new summaries.
 
-## Faculty hiring data
+## Faculty hiring data analysis
 
 The real-data analysis is in **`./application/`**. It contains adjacency matrices and institution metadata for computer science, business, and history, together with `hiring-data-analysis.R`.
 
