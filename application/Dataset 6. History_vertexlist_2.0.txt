@@ -1,0 +1,146 @@
+# u	pi	USN2009	PuPr--	Region  	institution
+1	1.54	5	0	Northeast	Harvard University
+2	2.41	1	0	Northeast	Yale University
+3	4.80	1	1	West     	UC Berkeley
+4	5.16	1	0	Northeast	Princeton University
+5	5.45	1	0	West     	Stanford University
+6	6.19	5	0	Midwest  	University of Chicago
+7	7.00	7	0	Northeast	Columbia University
+8	9.97	36	0	Northeast	Brandeis University
+9	10.84	9	0	South    	Johns Hopkins University
+10	11.66	9	0	Northeast	University of Pennsylvania
+11	11.85	14	1	Midwest  	University of Wisconsin, Madison
+12	13.94	7	1	Midwest  	University of Michigan
+13	14.01	9	1	West     	UCLA
+14	15.65	14	0	Midwest  	Northwestern University
+15	17.39	12	0	Northeast	Cornell University
+16	17.74	17	0	Northeast	Brown University
+17	18.46	28	1	West     	UC Davis
+18	18.69	64	0	Northeast	University of Rochester
+19	20.44	17	0	Northeast	New York University
+20	23.18	33	1	West     	UC San Diego
+21	25.01	14	0	South    	Duke University
+22	25.21	24	1	Midwest  	University of Minnesota, Minneapolis
+23	27.27	20	1	Northeast	Rutgers University
+24	28.00	12	1	South    	University of North Carolina, Chapel Hill
+25	29.17	20	1	South    	University of Virginia
+26	29.69	42	0	West     	University of Southern California
+27	32.10	26	1	West     	University of Washington
+28	33.77	28	0	Northeast	MIT
+29	35.45	17	1	South    	University of Texas, Austin
+30	35.83	28	0	South    	Emory University
+31	37.48	22	1	Midwest  	Indiana University
+32	37.78	71	1	Northeast	State University of New York, Stony Brook
+33	40.18	22	1	Midwest  	University of Illinois, Urbana Champaign
+34	41.60	28	0	Midwest  	Washington University, St. Louis
+35	42.05	71	1	West     	UC Riverside
+36	43.05	56	1	Midwest  	Michigan State University
+37	45.07	42	1	West     	UC Irvine
+38	45.41	42	1	West     	UC Santa Barbara
+39	46.00	64	1	Northeast	State University of New York, Binghamton
+40	46.10	36	0	South    	Georgetown University
+41	46.53	42	1	West     	University of Arizona
+42	47.59	33	0	South    	University of Maryland, College Park
+43	47.71	101	0	South    	Catholic University of America
+44	48.11	48	1	South    	University of Florida
+45	48.68	36	0	Northeast	Carnegie Mellon University
+46	50.83	42	1	Northeast	University of Pittsburgh
+47	51.36	56	0	Northeast	Tufts University
+48	51.57	36	0	Midwest  	University of Notre Dame
+49	53.53	33	0	South    	Rice University
+50	54.79	85	1	Northeast	State University of New York, Buffalo
+51	55.13	64	0	West     	UC Santa Cruz
+52	56.23	48	0	Northeast	Boston University
+53	56.37	26	0	South    	Vanderbilt University
+54	58.48	56	0	South    	George Washington University
+55	59.19	56	1	Northeast	University of Connecticut
+56	59.20	71	1	West     	University of New Mexico
+57	60.87	24	1	Midwest  	Ohio State University
+58	63.54	52	1	South    	University of Georgia
+59	63.91	36	1	Midwest  	University of Iowa
+60	65.01	64	1	Northeast	University of Massachusetts, Amherst
+61	67.84	92	1	Midwest  	Northern Illinois University
+62	69.04	71	0	South    	University of Miami
+63	69.26	56	0	Northeast	Boston College
+64	71.29	36	1	Midwest  	University of Illinois, Chicago
+65	71.68	64	1	Northeast	Temple University
+66	72.35	48	0	West     	Claremont Graduate University
+67	73.26	81	1	South    	Louisiana State University
+68	74.21	52	1	Midwest  	University of Kansas, Lawrence
+69	74.30	92	1	West     	University of Hawaii, Manoa
+70	74.31	92	0	Midwest  	Case Western Reserve University
+71	75.99	56	0	South    	Tulane University
+72	76.92	119	1	Midwest  	Wayne State University
+73	76.97	101	1	South    	Florida State University
+74	77.39	124	0	Northeast	Drew University
+75	77.60	48	1	Northeast	Pennsylvania State University
+76	78.29	52	0	Northeast	Princeton Theological Seminary
+77	79.47	42	1	South    	College of William and Mary
+78	80.84	107	1	Midwest  	University of Cincinnati
+79	83.11	119	1	South    	Florida International University
+80	83.33	92	1	South    	University of Tennessee, Knoxville
+81	83.99	52	1	West     	University of Colorado, Boulder
+82	84.09	101	1	Midwest  	Ohio University
+83	84.60	64	1	South    	University of Delaware
+84	84.69	56	1	West     	University of Oregon
+85	85.89	85	1	South    	University of Kentucky
+86	86.51	124	1	Midwest  	University of Toledo
+87	87.35	92	0	South    	American University, Washington
+88	88.85	114	1	South    	Georgia State University
+89	90.22	71	1	West     	Arizona State University
+90	90.84	56	1	Midwest  	University of Missouri, Columbia
+91	91.22	92	1	West     	University of Utah
+92	93.18	81	1	Northeast	University of New Hampshire
+93	93.47	107	1	Northeast	State University of New York, Albany
+94	93.82	28	1	Northeast	CUNY Graduate Center
+95	93.91	81	0	Northeast	Clark University
+96	94.03	107	1	South    	University of Houston
+97	94.98	71	0	Northeast	Syracuse University
+98	96.38	114	0	Midwest  	Marquette University
+99	97.19	124	1	Midwest  	Kent State University
+100	99.42	124	1	Midwest  	Bowling Green State University
+101	99.55	119	1	Northeast	University of Maine
+102	99.60	92	1	South    	University of Mississippi
+103	100.11	107	1	West     	Washington State University, Pullman
+104	100.70	107	1	Midwest  	Miami University, Ohio
+105	101.75	92	1	Midwest  	Kansas State University
+106	102.67	71	1	South    	University of Oklahoma
+107	102.94	107	0	South    	Howard University
+108	103.88	123	1	Midwest  	University of Missouri, Kansas City
+109	104.87	81	1	Midwest  	University of Nebraska, Lincoln
+110	104.93	71	0	Northeast	Jewish Theological Seminary of America
+111	106.70	114	0	Northeast	Saint Johns University
+112	106.74	92	0	Northeast	Northeastern University
+113	107.71	124	0	South    	Texas Christian University
+114	108.36	107	1	South    	Auburn University
+115	110.88	101	1	Midwest  	Iowa State University
+116	111.93	85	0	West     	Graduate Theological Union
+117	112.10	123	0	Northeast	Lehigh University
+118	112.31	71	1	Midwest  	Purdue University
+119	113.16	85	1	South    	University of South Carolina
+120	113.49	124	1	South    	University of North Texas, Denton
+121	115.09	119	0	Midwest  	Loyola University Chicago
+122	115.50	85	1	South    	Texas A&M
+123	115.76	114	1	South    	University of Arkansas, Fayetteville
+124	116.22	123	1	West     	Northern Arizona University
+125	116.38	114	1	South    	West Virginia University
+126	117.00	85	0	Northeast	Fordham University
+127	117.54	101	1	South    	University of Alabama, Tuscaloosa
+128	118.42	124	1	South    	University of Southern Mississippi
+129	119.66	124	1	Midwest  	University of Akron
+130	120.16	123	1	South    	University of Texas, Dallas
+131	122.43	101	1	West     	University of Nevada, Reno
+132	122.59	124	1	Midwest  	Illinois State University
+133	122.79	123	1	Midwest  	Southern Illinois University, Carbondale
+134	122.94	124	0	South    	Southern Baptist Theological Seminary
+135	123.37	124	1	Midwest  	Western Michigan University
+136	123.83	85	0	Midwest  	Saint Louis University
+137	123.89	123	1	South    	University of Texas, Arlington
+138	124.26	124	1	West     	University of Idaho, Moscow
+139	125.73	124	1	South    	Texas Tech University
+140	125.93	124	1	South    	University of Memphis
+141	127.36	124	1	South    	Mississippi State University
+142	129.90	64	1	South    	George Mason University
+143	130.04	123	1	South    	Oklahoma State University
+144	135.54	124	1	South    	Middle Tennessee State University
+145	145.00	.	.	Earth    	All others
